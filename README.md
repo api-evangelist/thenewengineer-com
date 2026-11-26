@@ -1,4 +1,4 @@
-# thenewengineer-com
+# The New Engineer
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,149 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-thenewengineer-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://thenewengineer.com/
+The New Engineer provides AI‑enhanced HVAC and MEP engineering tools. Their platform connects large language models to design software such as Revit, allowing engineers to calculate pressure drops, water volumes, and other system parameters directly from IFC or Revit models. Users can interact via a web UI, AI assistants like Claude or ChatGPT, or integrate the service into their own workflows. The service emphasizes reproducible, rigorous calculations backed by ASHRAE data, targeting HVAC professionals seeking AI‑driven design assistance.
+
+**Areas:** HVAC · AI · Engineering · Design · MEP
+
+## The New Engineer on APIs.io
+
+Everything profiled for The New Engineer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thenewengineer-com/](https://apis.io/providers/thenewengineer-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (33)
+
+- [The New Engineer Admin API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-admin-api/) — The Admin API from The New Engineer — 23 operation(s) for admin.
+- [The New Engineer AI API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-ai-api/) — The Ai API from The New Engineer — 1 operation(s) for ai.
+- [The New Engineer Assistance API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-assistance-api/) — The Assistance API from The New Engineer — 1 operation(s) for assistance.
+- [The New Engineer Bibliotheque API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-bibliotheque-api/) — The Bibliotheque API from The New Engineer — 5 operation(s) for bibliotheque.
+- [The New Engineer Centrales API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-centrales-api/) — The Centrales API from The New Engineer — 1 operation(s) for centrales.
+- [The New Engineer Charge API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-charge-api/) — The Charge API from The New Engineer — 1 operation(s) for charge.
+- [The New Engineer Circuits IFC API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-circuits-ifc-api/) — The Circuits IFC API from The New Engineer — 1 operation(s) for circuits ifc.
+- [The New Engineer Compte API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-compte-api/) — The Compte API from The New Engineer — 1 operation(s) for compte.
+- [The New Engineer Comptes API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-comptes-api/) — The comptes API from The New Engineer — 10 operation(s) for comptes.
+- [The New Engineer Confidentialite API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-confidentialite-api/) — The Confidentialite API from The New Engineer — 1 operation(s) for confidentialite.
+- [The New Engineer Connecteur Revit API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-connecteur-revit-api/) — The Connecteur Revit API from The New Engineer — 2 operation(s) for connecteur revit.
+- [The New Engineer Documentation API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-documentation-api/) — The Documentation API from The New Engineer — 1 operation(s) for documentation.
+- [The New Engineer Expansion API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-expansion-api/) — The Expansion API from The New Engineer — 2 operation(s) for expansion.
+- [The New Engineer Extension Aeraulique API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-extension-aeraulique-api/) — The Extension Aeraulique API from The New Engineer — 1 operation(s) for extension aeraulique.
+- [The New Engineer Graphes API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-graphes-api/) — The Graphes API from The New Engineer — 1 operation(s) for graphes.
+- [The New Engineer Ia API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-ia-api/) — The Ia API from The New Engineer — 12 operation(s) for ia.
+- [The New Engineer Interne API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-interne-api/) — The Interne API from The New Engineer — 6 operation(s) for interne.
+- [The New Engineer Maquettes API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-maquettes-api/) — The Maquettes API from The New Engineer — 3 operation(s) for maquettes.
+- [The New Engineer Models API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-models-api/) — The Models API from The New Engineer — 58 operation(s) for models.
+- [The New Engineer Nettoyage API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-nettoyage-api/) — The Nettoyage API from The New Engineer — 1 operation(s) for nettoyage.
+- [The New Engineer Notes Pieces API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-notes-pieces-api/) — The Notes Pieces API from The New Engineer — 2 operation(s) for notes pieces.
+- [The New Engineer Paiement API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-paiement-api/) — The Paiement API from The New Engineer — 3 operation(s) for paiement.
+- [The New Engineer Parametres API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-parametres-api/) — The Parametres API from The New Engineer — 1 operation(s) for parametres.
+- [The New Engineer Pdc API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-pdc-api/) — The Pdc API from The New Engineer — 1 operation(s) for pdc.
+- [The New Engineer Preferences API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-preferences-api/) — The Preferences API from The New Engineer — 1 operation(s) for preferences.
+- [The New Engineer Recette API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-recette-api/) — The Recette API from The New Engineer — 9 operation(s) for recette.
+- [The New Engineer Region API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-region-api/) — The Region API from The New Engineer — 1 operation(s) for region.
+- [The New Engineer Reseaux API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-reseaux-api/) — The Reseaux API from The New Engineer — 1 operation(s) for reseaux.
+- [The New Engineer Revit API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-revit-api/) — The Revit API from The New Engineer — 9 operation(s) for revit.
+- [The New Engineer Systemes API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-systemes-api/) — The Systemes API from The New Engineer — 1 operation(s) for systemes.
+- [The New Engineer Systems API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-systems-api/) — The Systems API from The New Engineer — 1 operation(s) for systems.
+- [The New Engineer Takeoff API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-takeoff-api/) — The Takeoff API from The New Engineer — 2 operation(s) for takeoff.
+- [The New Engineer Water API](https://apis.io/apis/thenewengineer-com/thenewengineer-com-water-api/) — The Water API from The New Engineer — 2 operation(s) for water.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The New Engineer Agentic Access](https://apis.io/agentic-access/thenewengineer-com/thenewengineer-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Body_televerser_api_models_post](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-body-televerser-api-models-post/)
+- [DemandeCircuit](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-demande-circuit/)
+- [DemandeDeCircuits](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-demande-de-circuits/)
+- [DemandeReperes](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-demande-reperes/)
+- [DemandeReseau](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-demande-reseau/)
+- [DemandeVirtuelle](https://apis.io/schemas/thenewengineer-com/thenewengineer-com-demande-virtuelle/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Thenewengineer Com Context](https://apis.io/jsonld/thenewengineer-com/thenewengineer-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The New Engineer API Rules](https://apis.io/rules/thenewengineer-com/thenewengineer-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The New Engineer Domain Security](https://apis.io/security/thenewengineer-com/thenewengineer-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://thenewengineer.com/)
+- [Documentation](https://thenewengineer.com/documentation)
+- [Privacy policy](https://thenewengineer.com/confidentialite)
+
+## API Evangelist rating
+
+**Kin Score 31.3** — thin · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 49.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 10.5 |
+
+**Agent readiness 29.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 13.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thenewengineer-com/](https://apis.io/providers/thenewengineer-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The New Engineer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thenewengineer-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
